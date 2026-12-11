@@ -11,11 +11,16 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#FFF8E7",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.trovexkode.micasita",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -34,17 +39,25 @@
       [
         "expo-camera",
         {
-          "cameraPermission": "Se usa la cámara para escanear códigos de barras."
+          "cameraPermission": "Se usa la cámara para escanear códigos de barras.",
+          "recordAudioAndroid": false
         }
       ],
       [
         "expo-image-picker",
         {
           "photosPermission": "Se usa la galería para elegir la foto del producto.",
-          "cameraPermission": "Se usa la cámara para tomar la foto del producto."
+          "cameraPermission": "Se usa la cámara para tomar la foto del producto.",
+          "microphonePermission": false
         }
       ],
       "expo-sharing"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9e3fe6be-8cb7-437b-896a-723b99ce984b"
+      }
+    },
+    "owner": "not_salvatore1"
   }
 }
